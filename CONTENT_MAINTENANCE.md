@@ -71,3 +71,16 @@ log. People can edit the backlog and rotation; the session appends to the log.
 ## Log
 
 <!-- newest first: ### YYYY-MM-DD · Day N · Area -->
+
+### 2026-11-29 · Day 13 · N5 grammar + mock + HSK 4 vocabulary
+
+- Checked (third pass): `src/data/langs/ja-n5.ts` — every example reading kana by kana, Thai example translations, absolute rules against the file's own examples, distractors, mock numbers and pass marks. Items in the open 2026-11-01 and 2026-11-15 PRs were not repeated.
+- Fix `n5-m-g1-q5`: distractor 休みます fit "きのうは かぜを ひきましたから、学校を ___" (I caught a cold, so I'm off today); stem → "きのうは かぜを ひいて、学校を ___。" and the explanation now says きのうは sets the tense of the final verb.
+- Fix `n5-g15` まだ～ていません check: 書きません (won't write yet) and 書いています (still writing) are also correct; → 書きませんでした, 書いてください.
+- Fix `n5-g7` い-adj check: 暑くない日 is also correct; → 暑く.
+- Fix `n5-g13` 上手 key point: "never used about yourself" is contradicted by the file's own n5-g8-q5 (日本語が少しじょうずになりました); → "usually for others; be modest about yourself".
+- Fix `n5-g2` intro: "the verb is always last" — sentences end in です/ね/よ or have no verb; → "the verb (or です) comes at the end".
+- Fix `n5-g6` tip: "robots use あります" (ロボットがいます is common) and cars move yet take あります; → vehicles take あります even though they move.
+- Fix `n5-m-l4-q4` explanation: added "บ่าย" (afternoon), which the audio does not say; → "สามโมงครึ่ง".
+- Backlog (Sunday): HSK 4 vocabulary part 2 continued — new file `src/data/langs/zh-hsk4-vocab-e.ts` with words h4-401 … h4-500 in chapters 17–20 (health and life stages; nature, places and directions; abstract nouns; common verbs). Checked against HSK 1–3 and h4-1 … h4-400 (open PRs) for repeats (none; 厨房, 作用, 出现, 机会 were HSK 3 and swapped out); pinyin cross-checked with pypinyin. Not shown in the app yet. Progress: 200 of 300 words for part 2.
+- Needs human review: `n5-m-g1-q7` 見たいです as an indirect invitation, `n5-m-g1-q6` written-style 広く、, `n5-g12-q8` colloquial するのができません — borderline second answers; HSK 4 level of 墙, 桥, 光, 火; examples using 河, 针 and place names; a native-speaker spot-check of the 100 new examples.
