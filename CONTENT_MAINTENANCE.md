@@ -71,3 +71,15 @@ log. People can edit the backlog and rotation; the session appends to the log.
 ## Log
 
 <!-- newest first: ### YYYY-MM-DD · Day N · Area -->
+
+### 2026-11-30 · Day 0 · English vocabulary, chapters 1–7
+
+- Checked (third pass, focused on pos vs meaning, Thai example translations, English examples, synonyms and noun/verb pronunciation): `src/data/vocabulary.ts` chapters travel, office-hr, meetings, communication, health-safety, customer-service, finance (280 words). Items in the open 2026-11-02 and 2026-11-16 PRs were not repeated.
+- Fix `ohr-24` subordinate (noun): pronunciation "-เนท" is the verb ending; → "ซะ-บอร์-ดิ-เนิท".
+- Fix `mtg-22` outline: pos n./v. with only the noun meaning while the example uses the verb, and the Thai repeated ร่าง; → "โครงร่าง/สรุปประเด็นคร่าวๆ", example "เขาสรุปประเด็นหลักคร่าวๆ ก่อนเริ่มการอภิปราย".
+- Fix `trv-10` refund and `fin-5` audit: pos n./v. with only the noun meaning; verb added.
+- Fix `ohr-11` competitive: Thai example "มีความสามารถในการแข่งขัน" said the package itself competes; → "อยู่ในระดับที่แข่งขันได้ในตลาด".
+- Fix `com-35` straightforward: "easy to follow" was translated "เข้าใจง่าย" (easy to understand); → "ไม่ซับซ้อนและทำตามได้ง่าย".
+- Fix `fin-23` reminder: Thai example added "letter" (จดหมาย); → "คำเตือน".
+- Improvement `mtg-34` breakthrough: Thai word order "ทั้งสองฝ่ายในที่สุดก็…" → "ในที่สุดทั้งสองฝ่ายก็…".
+- Needs human review: `cs-25` estimate gives only the verb pronunciation though the example uses the noun; Thai examples `mtg-4` (ข้อสรุปร่วมกัน vs ความเห็นพ้องต้องกัน), `mtg-38` (ผ่านมติ vs ลงมติ), `ohr-28`, `ohr-6` (package dropped), `cs-17`; `mtg-34` "ทรู" for "through"; `ohr-4` synonym "manager" is loose. Left as is.
