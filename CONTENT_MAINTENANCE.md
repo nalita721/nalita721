@@ -71,3 +71,12 @@ log. People can edit the backlog and rotation; the session appends to the log.
 ## Log
 
 <!-- newest first: ### YYYY-MM-DD · Day N · Area -->
+
+### 2026-12-01 · Day 1 · English vocabulary, chapters 8–13
+
+- Checked (second pass, focused on pos vs meaning, Thai example translations, pronunciation and remaining mnemonic roots): `src/data/vocabulary.ts` chapters marketing, IT, logistics, real estate, manufacturing, C1 (240 words). Items in the open 2026-11-17 PR were not repeated.
+- Fix pos with two classes but one meaning: `mkt-8` launch, `mkt-15` retail, `mkt-27` benchmark, `mkt-31` bundle, `c1-27` hedge — the missing sense added (the examples of mkt-8, mkt-15, mkt-27 use the missing one).
+- Fix false roots: `mf-12` assemble (-semble from simul "together", not "similar"); `c1-36` accountability (accountable + -ity, not account + ability); `re-6` furnished (from furnish; furniture comes from furnish too, not the reverse); `it-38` automate (Greek automatos; "mate" is not a part).
+- Fix `re-39` parking space: Thai counted the space with คัน (classifier for cars); → "ที่จอดรถประจำหนึ่งช่อง".
+- Improvement `re-21` property tax: pronunciation used a space and "พร็อพ" unlike every other entry; → "พรอพ-เพอร์-ที-แท็กซ์".
+- Needs human review: `mf-28` waste verb sense "สิ้นเปลือง"; Thai examples `log-17`, `c1-12`, `log-11`; `re-34` broker origin is a theory; `c1-17` procurement pronunciation lacks /r/. Left as is.
