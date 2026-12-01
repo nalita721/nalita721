@@ -267,7 +267,7 @@ export const grammarTopics: GrammarTopic[] = [
           },
         },
       ],
-      tipTh: 'เกร็ดจำง่าย: เจอ "since" ให้คิดถึง Present Perfect เสมอ (since = ตั้งแต่...จนถึงตอนนี้) "yesterday/last.../ago" คือสัญญาณของ Past Simple ส่วน "By + เวลาในอนาคต / By the time" ให้นึกถึง will have + V3 ทันที',
+      tipTh: 'เกร็ดจำง่าย: เจอ "since" ที่แปลว่า "ตั้งแต่" ให้คิดถึง Present Perfect (since = ตั้งแต่...จนถึงตอนนี้) "yesterday/last.../ago" คือสัญญาณของ Past Simple ส่วน "By + เวลาในอนาคต / By the time" ให้นึกถึง will have + V3 ทันที',
     },
     writingPrompts: [
       { id: 'tn-w1', promptTh: 'แต่งประโยคเกี่ยวกับสิ่งที่คุณทำเป็นประจำทุกวัน โดยใช้ Present Simple', hintEn: 'every day / usually', sampleAnswer: 'I check my emails every morning before starting work.', sampleAnswerTh: 'ฉันเช็กอีเมลทุกเช้าก่อนเริ่มทำงาน' },
@@ -615,7 +615,7 @@ export const grammarTopics: GrammarTopic[] = [
           label: 'whose → แสดงความเป็นเจ้าของ',
           explanation: 'ใช้แทน "ของใคร/ของสิ่งนั้น" ได้ทั้งคนและสิ่งของ และต้องตามด้วยคำนามทันที',
           exampleEn: 'The employee whose desk is near the window requested a transfer.',
-          exampleTh: 'พนักงานที่โต๊ะอยู่ใกล้หน้าต่างขอย้ายแผนก',
+          exampleTh: 'พนักงานที่โต๊ะอยู่ใกล้หน้าต่างได้ยื่นขอโอนย้าย',
           pattern: 'คำนาม + whose + คำนาม + V',
           highlight: 'whose desk',
           check: {
@@ -790,7 +790,7 @@ export const grammarTopics: GrammarTopic[] = [
           pattern: 'good → better → best · bad → worse → worst',
           highlight: 'better than',
           check: {
-            sentence: 'Customer complaints were ____ this month than in any previous month.',
+            sentence: 'Delivery delays were ____ this month than in any previous month.',
             choices: ['bad', 'worse', 'worst', 'badly'],
             answerIndex: 1,
             explanation: 'มี than ต้องใช้ขั้นกว่า และ bad เป็นรูปพิเศษ: bad → worse → worst จึงใช้ worse',
@@ -833,7 +833,7 @@ export const grammarTopics: GrammarTopic[] = [
           highlight: 'as reliable as',
           check: {
             sentence: 'Please reply to the client as ____ as possible.',
-            choices: ['quick', 'quickly', 'more quickly', 'quickest'],
+            choices: ['quickness', 'quickly', 'more quickly', 'quickest'],
             answerIndex: 1,
             explanation: 'ระหว่าง as...as ใช้รูปปกติ และคำนี้ขยายกริยา reply จึงต้องเป็น adverb (quickly)',
           },
@@ -844,7 +844,7 @@ export const grammarTopics: GrammarTopic[] = [
     writingPrompts: [
       { id: 'cp-w1', promptTh: 'แต่งประโยคเปรียบเทียบสองสิ่งโดยใช้ comparative + than', hintEn: '...er/more...than', sampleAnswer: "This year's sales are higher than last year's.", sampleAnswerTh: 'ยอดขายปีนี้สูงกว่าปีที่แล้ว' },
       { id: 'cp-w2', promptTh: 'แต่งประโยคเปรียบเทียบตั้งแต่ 3 สิ่งขึ้นไปโดยใช้ superlative', hintEn: 'the ...est / the most', sampleAnswer: 'This is the most efficient method we have tried.', sampleAnswerTh: 'นี่คือวิธีที่มีประสิทธิภาพที่สุดที่เราเคยลอง' },
-      { id: 'cp-w3', promptTh: 'แต่งประโยคโดยใช้โครงสร้าง "The more..., the more..."', hintEn: 'The more..., the more...', sampleAnswer: 'The more we practice, the better we become.', sampleAnswerTh: 'ยิ่งเราฝึกฝนมากเท่าไหร่ เราก็ยิ่งเก่งขึ้นเท่านั้น' },
+      { id: 'cp-w3', promptTh: 'แต่งประโยคโดยใช้โครงสร้าง "The + ขั้นกว่า..., the + ขั้นกว่า..."', hintEn: 'The more..., the better...', sampleAnswer: 'The more we practice, the better we become.', sampleAnswerTh: 'ยิ่งเราฝึกฝนมากเท่าไหร่ เราก็ยิ่งเก่งขึ้นเท่านั้น' },
     ],
     questions: [
       { id: 'cp-1', sentence: 'This model is ____ than the previous version.', choices: ['efficient', 'more efficient', 'most efficient', 'efficiently'], answerIndex: 1, explanation: 'เปรียบเทียบสองสิ่งใช้ comparative "more efficient than"' },
@@ -960,7 +960,7 @@ export const grammarTopics: GrammarTopic[] = [
     writingPrompts: [
       { id: 'bs-w1', promptTh: 'แต่งประโยคพื้นฐานโครงสร้าง S+V+O', hintEn: 'Subject + Verb + Object', sampleAnswer: 'The team completed the project on time.', sampleAnswerTh: 'ทีมงานทำโครงการเสร็จตรงเวลา' },
       { id: 'bs-w2', promptTh: 'แต่งประโยคที่ประธานเป็นเอกพจน์ (he/she/it) โดยเติม -s ที่กริยา', hintEn: 'he/she/it + verb-s', sampleAnswer: 'She manages the customer service team.', sampleAnswerTh: 'เธอดูแลทีมบริการลูกค้า' },
-      { id: 'bs-w3', promptTh: 'แต่งประโยคที่ประธานเป็นพหูพจน์ โดยกริยาไม่เติม -s', hintEn: 'they/we + verb', sampleAnswer: 'The employees work from home on Fridays.', sampleAnswerTh: 'พนักงานทำงานจากที่บ้านในวันศุกร์' },
+      { id: 'bs-w3', promptTh: 'แต่งประโยคที่ประธานเป็นพหูพจน์ โดยกริยาไม่เติม -s', hintEn: 'they/we + verb', sampleAnswer: 'The employees work from home on Fridays.', sampleAnswerTh: 'พนักงานทำงานจากที่บ้านทุกวันศุกร์' },
     ],
     questions: [
       { id: 'bs-1', sentence: 'The manager ____ the weekly report every Monday.', choices: ['review', 'reviews', 'reviewing', 'reviewed'], answerIndex: 1, explanation: 'ประธานเอกพจน์ "The manager" (he/she/it) กริยาต้องเติม -s (reviews)' },
@@ -1079,7 +1079,7 @@ export const grammarTopics: GrammarTopic[] = [
       { id: 'pt-w3', promptTh: 'แต่งประโยคบอกแผนในอนาคตอันใกล้โดยใช้ Present Continuous', hintEn: 'tomorrow / next week', sampleAnswer: 'We are launching the new product next week.', sampleAnswerTh: 'เราจะเปิดตัวผลิตภัณฑ์ใหม่ในสัปดาห์หน้า' },
     ],
     questions: [
-      { id: 'pt-1', sentence: 'She usually ____ to work by bus.', choices: ['travel', 'travels', 'is travelling', 'was travelling'], answerIndex: 1, explanation: '"usually" บ่งบอกกิจวัตร ใช้ present simple (travels)' },
+      { id: 'pt-1', sentence: 'She usually ____ to work by bus.', choices: ['travel', 'travels', 'is traveling', 'was traveling'], answerIndex: 1, explanation: '"usually" บ่งบอกกิจวัตร ใช้ present simple (travels)' },
       { id: 'pt-2', sentence: 'Look! The client ____ into the building right now.', choices: ['walks', 'walk', 'is walking', 'walked'], answerIndex: 2, explanation: '"Look! ... right now" บ่งบอกสิ่งที่กำลังเกิดขึ้น ใช้ present continuous (is walking)' },
       { id: 'pt-3', sentence: 'The company ____ its products to over 20 countries every year.', choices: ['export', 'exports', 'is exporting', 'exported'], answerIndex: 1, explanation: '"every year" บ่งบอกความจริงทั่วไป ใช้ present simple (exports)' },
       { id: 'pt-4', sentence: 'Right now, the team ____ on the quarterly report.', choices: ['works', 'work', 'is working', 'worked'], answerIndex: 2, explanation: '"Right now" บ่งบอกสิ่งที่กำลังเกิดขึ้น ใช้ present continuous (is working)' },
@@ -1334,9 +1334,9 @@ export const grammarTopics: GrammarTopic[] = [
       tipTh: 'เกร็ดจำง่าย: หลัง suggest, recommend, require, insist, demand หรือ it is essential/important that ให้ใช้กริยารูปเดิม (base form) เสมอ ไม่ว่าประธานจะเป็นใคร',
     },
     writingPrompts: [
-      { id: 'mix-w1', promptTh: 'แต่งประโยคเงื่อนไขแบบผสม: เงื่อนไขในอดีต ผลลัพธ์ในปัจจุบัน', hintEn: 'If + had + past participle, ...would + verb', sampleAnswer: 'If we had invested earlier, we would be ahead of our competitors now.', sampleAnswerTh: 'ถ้าเราลงทุนไปตั้งแต่แรก ตอนนี้เราคงนำหน้าคู่แข่งไปแล้ว' },
+      { id: 'mix-w1', promptTh: 'แต่งประโยคเงื่อนไขแบบผสม: เงื่อนไขในอดีต ผลลัพธ์ในปัจจุบัน', hintEn: 'If + had + past participle, ...would + verb', sampleAnswer: 'If we had invested earlier, we would be ahead of our competitors now.', sampleAnswerTh: 'ถ้าเราลงทุนเร็วกว่านี้ ตอนนี้เราคงนำหน้าคู่แข่งไปแล้ว' },
       { id: 'mix-w2', promptTh: 'แต่งประโยคโดยใช้ subjunctive หลังคำว่า "recommend that"', hintEn: 'recommend that + verb base', sampleAnswer: 'The consultant recommended that the team revise the proposal.', sampleAnswerTh: 'ที่ปรึกษาแนะนำให้ทีมแก้ไขข้อเสนอ' },
-      { id: 'mix-w3', promptTh: 'แต่งประโยคโดยใช้โครงสร้าง "It is important that..."', hintEn: 'It is important that + verb base', sampleAnswer: 'It is important that everyone follow the new safety guidelines.', sampleAnswerTh: 'ทุกคนจำเป็นต้องปฏิบัติตามแนวทางความปลอดภัยใหม่' },
+      { id: 'mix-w3', promptTh: 'แต่งประโยคโดยใช้โครงสร้าง "It is important that..."', hintEn: 'It is important that + verb base', sampleAnswer: 'It is important that everyone follow the new safety guidelines.', sampleAnswerTh: 'เป็นเรื่องสำคัญที่ทุกคนต้องปฏิบัติตามแนวทางความปลอดภัยใหม่' },
     ],
     questions: [
       { id: 'mix-1', sentence: 'If the team ____ the deadline last month, the client would still trust us now.', choices: ['met', 'had met', 'would meet', 'meets'], answerIndex: 1, explanation: 'เงื่อนไขในอดีต ผลลัพธ์ในปัจจุบัน ใช้ If + had + past participle' },
