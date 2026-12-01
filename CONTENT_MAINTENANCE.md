@@ -71,3 +71,14 @@ log. People can edit the backlog and rotation; the session appends to the log.
 ## Log
 
 <!-- newest first: ### YYYY-MM-DD · Day N · Area -->
+
+### 2026-12-02 · Day 2 · English grammar
+
+- Checked (second pass, focused on key-point checks, writing prompts and sample answers, Thai example translations): `src/data/grammar.ts`, all 11 topics. Items in the open 2026-11-18 PR were not repeated.
+- Fix comparative "as … as" check: "as quick as possible" is common informal English, so "quick" was a second answer; → "quickness" (key "quickly" unchanged).
+- Fix comparative irregular-forms check: "Customer complaints were worse" is odd (complaints are more/fewer); → "Delivery delays were ____ …" (key "worse" unchanged).
+- Fix tense tip: "since → always Present Perfect" contradicts the conjunction topic (since = because); now limited to since = "ตั้งแต่".
+- Fix `cp-w3`: prompt and hint said "The more…, the more…" while the lesson and sample use "The + comparative…, the + comparative" (the better); prompt and hint updated.
+- Fix Thai sample/example translations that changed a detail: `mix-w1` "ตั้งแต่แรก" for "earlier" → "เร็วกว่านี้"; `mix-w3` used จำเป็น (essential) for "It is important that" → "เป็นเรื่องสำคัญที่…"; whose example added "แผนก" → "ได้ยื่นขอโอนย้าย"; `bs-w3` lost "every Friday" → "ทุกวันศุกร์".
+- Improvement `pt-1`: British "travelling" → American "traveling", matching "canceled" elsewhere in the file and TOEIC usage.
+- Needs human review: `clft-w1` "ไอเดียที่ชนะ" calque; Despite example "แม้จะมีฝน"; word-form adverb example "She presented impressively." is unnatural without an object. Left as is.
