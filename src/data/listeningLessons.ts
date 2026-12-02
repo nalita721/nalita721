@@ -83,7 +83,7 @@ export const listeningLessons: ListeningLesson[] = [
         label: 'ภาพสิ่งของ: is being V3 กับ has been V3',
         explanation:
           'ถ้าภาพไม่มีคน แต่ประโยคใช้ "is/are being + V3" (กำลังถูกทำ) มักผิด เพราะต้องมีคนกำลังทำอยู่ในภาพ ภาพสิ่งของที่วางนิ่งๆ ให้มองหา "has/have been + V3" หรือ "is/are + V3" ซึ่งบอกสภาพที่เป็นอยู่ เช่น have been stacked, is parked',
-        pattern: 'ไม่มีคน → has been V3 ✅ / is being V3 ❌',
+        pattern: 'ไม่มีคน → has been V3 ✅ / is being V3 ⚠️ (ยกเว้น is being displayed)',
         exampleEn: 'Some chairs have been stacked against the wall.',
         exampleTh: 'เก้าอี้ถูกวางซ้อนไว้ชิดกำแพง (บอกสภาพที่เป็นอยู่ ไม่ต้องมีคนในภาพ)',
         highlight: 'have been stacked',
@@ -116,7 +116,7 @@ export const listeningLessons: ListeningLesson[] = [
           choices: ['A', 'B', 'C', 'D'],
           answerIndex: 2,
           explanation:
-            'C "watering some plants" ตรงกับภาพ ส่วน A และ D ใช้สิ่งที่อยู่ในภาพ (window, curtains) แต่การกระทำผิด และ B ซื้อดอกไม้ไม่ปรากฏในภาพ',
+            'C "watering some plants" ตรงกับภาพ ส่วน A และ D ใช้คำที่เกี่ยวกับหน้าต่าง (window, curtains) แต่การกระทำไม่ตรงกับภาพ และ B ซื้อดอกไม้ไม่ปรากฏในภาพ',
         },
       },
     ],
@@ -135,7 +135,7 @@ export const listeningLessons: ListeningLesson[] = [
       {
         label: 'คำแรกบอกคำตอบ',
         explanation:
-          'คำถาม WH (Who, When, Where, Why, How...) คำแรกคือหัวใจ — ได้ยิน Where ให้หาสถานที่ ได้ยิน When ให้หาเวลา และจำไว้ว่าคำถาม WH ตอบด้วย Yes/No ไม่ได้',
+          'คำถาม WH (Who, When, Where, Why, How...) คำแรกคือหัวใจ — ได้ยิน Where ให้หาสถานที่ ได้ยิน When ให้หาเวลา และจำไว้ว่าคำถาม WH ตอบด้วย Yes/No ไม่ได้ (ยกเว้นประโยคชวนอย่าง Why don\'t we...?)',
         pattern: 'Where → สถานที่ / When → เวลา / Who → คน',
         exampleEn: 'Where is the staff meeting? — In conference room B.',
         exampleTh: 'ประชุมพนักงานจัดที่ไหน — ที่ห้องประชุม B',
@@ -186,7 +186,7 @@ export const listeningLessons: ListeningLesson[] = [
       {
         label: 'Yes/No, Tag และคำถาม "or"',
         explanation:
-          'คำถาม Yes/No และ tag question (..., isn\'t it?) ตอบด้วย Yes/No หรือข้อมูลยืนยันได้ แต่คำถามแบบ "A or B" ห้ามตอบ Yes/No — คำตอบที่ถูกคือเลือก A, เลือก B หรือ "either / neither / whichever"',
+          'คำถาม Yes/No และ tag question (..., isn\'t it?) ตอบด้วย Yes/No หรือข้อมูลยืนยันได้ แต่คำถามแบบ "A or B" แทบไม่ตอบด้วย Yes/No — คำตอบที่ถูกคือเลือก A, เลือก B หรือ "either / neither / whichever"',
         pattern: 'A or B? → A / B / either / neither',
         exampleEn: 'Should we meet on Monday or Tuesday? — Either day works for me.',
         exampleTh: 'เราควรนัดวันจันทร์หรือวันอังคาร — วันไหนก็ได้สำหรับฉัน',
@@ -269,7 +269,7 @@ export const listeningLessons: ListeningLesson[] = [
       {
         label: 'คำตอบถูกมักถอดความ (Paraphrase)',
         explanation:
-          'ตัวเลือกที่ถูกมักไม่ใช้คำเดิมจากบทสนทนา แต่ใช้คำที่ความหมายเดียวกัน ส่วนตัวเลือกที่ "ซ้ำคำเป๊ะๆ" กลับมักเป็นตัวลวง เช่น ได้ยิน "out of stock" คำตอบอาจเขียนว่า "unavailable"',
+          'ตัวเลือกที่ถูกมักไม่ใช้คำเดิมจากบทสนทนา แต่ใช้คำที่ความหมายเดียวกัน ส่วนตัวเลือกที่ "ซ้ำคำเป๊ะๆ" ต้องเช็กความหมายให้ดี เพราะตัวลวงมักหยิบคำที่ได้ยินมาหลอก เช่น ได้ยิน "out of stock" คำตอบอาจเขียนว่า "unavailable"',
         pattern: 'คำต่าง ความหมายเดียวกัน = ✅',
         exampleEn: 'I\'m afraid we\'re out of stock on that model.',
         exampleTh: 'เสียดายที่รุ่นนั้นสินค้าหมด → คำตอบอาจเขียนว่า "The item is unavailable."',

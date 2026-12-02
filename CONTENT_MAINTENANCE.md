@@ -71,3 +71,14 @@ log. People can edit the backlog and rotation; the session appends to the log.
 ## Log
 
 <!-- newest first: ### YYYY-MM-DD · Day N · Area -->
+
+### 2026-12-03 · Day 3 · English listening + Mock set 1 listening
+
+- Checked (third pass, focused on lesson tips stated too absolutely, quick-check explanations, speaker/tense of Part 3–4 questions against scripts, paraphrased distractors): `src/data/listeningLessons.ts` and Mock set 1 listening in `src/data/fullMockExam.ts` (Parts 1–4). Items in the open 2026-10-22 and 2026-11-19 PRs were not repeated.
+- Fix Part 1 quick check "ตัดตัวเลือกขณะฟัง": explanation said curtains are in the picture, which the picture description does not mention; reworded.
+- Fix Part 1 tip 4 pattern "no people → is being V3 ❌": "Items are being displayed" is a known correct answer for photos without people; → "⚠️ (ยกเว้น is being displayed)".
+- Fix Part 2 tip 4: "A or B questions must never be answered Yes/No" — a rising-intonation offer (coffee or tea?) can take "Yes, please"; → "แทบไม่ตอบด้วย Yes/No", matching the mock's L2-4 explanation.
+- Fix Part 2 tip 1: "WH questions can't be answered Yes/No" — Why don't we…? suggestions take "Sure", which tip 5 teaches; exception added.
+- Fix Part 3 paraphrase tip: "options repeating the exact words are usually distractors" is contradicted by the mock's own keys (L3-2-q3, L3-9-q3, L4-5-q2, L4-10-q3); reworded to check meaning.
+- Improvement `L4-7-q1`: distractor "In a warehouse store" (unnatural) → "In a retail store".
+- Needs human review: Part 4 paraphrase tip maps "renovation" to "repairs" (improvement work, not repair); `L3-13` script "compare the features first before deciding" is redundant (audio script, not changed). Left as is.

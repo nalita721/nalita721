@@ -567,7 +567,7 @@ const part4Data: TalkData[] = [
     script:
       'Before we begin the tour of the production floor, please put on the safety helmets and vests provided. Remember to stay within the marked walkways at all times, and do not approach any machinery without a supervisor present. Let\'s begin near the assembly line.',
     qs: [
-      { question: 'Where is this briefing taking place?', choices: ['In an office', 'In a factory', 'In a hospital', 'In a warehouse store'], answerIndex: 1, explanationTh: '"the production floor" และ "assembly line" (สายการผลิต) บอกว่าเป็นโรงงาน' },
+      { question: 'Where is this briefing taking place?', choices: ['In an office', 'In a factory', 'In a hospital', 'In a retail store'], answerIndex: 1, explanationTh: '"the production floor" และ "assembly line" (สายการผลิต) บอกว่าเป็นโรงงาน' },
       { question: 'What must visitors wear?', choices: ['Uniforms', 'Name tags', 'Gloves only', 'Safety helmets and vests'], answerIndex: 3, explanationTh: '"please put on the safety helmets and vests provided" (put on = wear)' },
       { question: 'What are visitors told not to do?', choices: ['Approach machinery without a supervisor', 'Take photographs', 'Ask questions', 'Bring bags'], answerIndex: 0, explanationTh: '"do not approach any machinery without a supervisor present"' },
     ],
