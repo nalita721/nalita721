@@ -81,11 +81,11 @@ Anna Weber`,
     part: 7,
     title: 'Part 7: Single Passage — Advertisement',
     difficulty: 'medium',
-    text: `GRAND OPENING SALE — City Center Electronics
+    text: `GRAND REOPENING SALE — City Center Electronics
 
 Visit our newly renovated store from June 1 to June 10 and enjoy discounts of up to 40% on all laptops, cameras, and accessories. The first 100 customers each day will receive a free wireless mouse.
 
-Store hours: 10:00 a.m. – 9:00 p.m., Monday through Sunday.
+Store hours: 10:00 a.m. – 9:00 p.m., daily.
 Location: 2nd Floor, City Center Mall.
 
 Members of our loyalty program will receive an additional 10% off. Sign up for free at the counter during the sale.`,
@@ -292,7 +292,7 @@ Lotus Language Center — Business English Courses (Summer Term)
 • Business Writing: Sat., 9:00 a.m.–12:00 p.m. — 6,800 baht
 • TOEIC Preparation: Sat., 1:00–4:00 p.m. — 7,500 baht
 
-All courses run for ten weeks, beginning July 6. Classes are limited to 12 students. Register before June 20 to receive a 15% early-registration discount. Companies enrolling three or more employees in the same course receive an additional 5% off. A free placement test is available every Friday at 5:00 p.m. Call 053-210-447 to reserve a seat.
+All courses run for ten weeks, beginning the week of July 6. Classes are limited to 12 students. Register before June 20 to receive a 15% early-registration discount. Companies enrolling three or more employees in the same course receive an additional 5% off. A free placement test is available every Friday at 5:00 p.m. Call 053-210-447 to reserve a seat.
 
 [Passage 2 — E-mail]
 
