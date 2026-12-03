@@ -71,3 +71,15 @@ log. People can edit the backlog and rotation; the session appends to the log.
 ## Log
 
 <!-- newest first: ### YYYY-MM-DD · Day N · Area -->
+
+### 2026-12-04 · Day 4 · English reading + Mock set 1 reading
+
+- Checked (third pass, focused on passage English, question wording vs choices, cross-passage dates and prices, NOT and inference questions): `src/data/reading.ts` and Mock set 1 reading in `src/data/fullMockExam.ts`. Items in the open 2026-10-23 and 2026-11-20 PRs were not repeated.
+- Fix `R7-S1`: "Can you contact them directly?" — the nearest noun is "customs", making q2 (key "Call the supplier", distractor "Visit the customs office") ambiguous; → "contact the supplier directly".
+- Fix `R7-S2-q1`: asked for the "main" responsibility while the ad lists three equally; → "What is one responsibility listed…".
+- Fix `R7-S3-q2`: distractor "Park on a different street" also describes the keyed visitor lot on Elm Street; → "Park at a nearby shopping mall".
+- Fix `R7-S8-q1`: "Who is hosting the webinar?" — the passage names Daniel Wu as presenter, not host; → "Who will lead the webinar?".
+- Fix `r7-6`: courses meeting Mon/Wed, Tue/Thu and Sat cannot all begin "July 6"; → "beginning the week of July 6".
+- Fix `r7-2`: "GRAND OPENING SALE" for a "newly renovated store"; → "GRAND REOPENING SALE".
+- Improvement `r7-2`: "Monday through Sunday" → "daily".
+- Needs human review: `R6-4` "a limited batch" collocation; `R7-T3` reminder email has no sender; none of the Part 6 passages (mock or lessons) has a sentence-insertion item, which the real TOEIC has once per passage. Left as is.

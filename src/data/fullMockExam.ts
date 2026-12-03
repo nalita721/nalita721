@@ -741,7 +741,7 @@ const part7Single: PassageData[] = [
       `[Text Message Chain]
 Amy (9:02 AM): Hi Tom, has the shipment from our supplier in Vietnam arrived yet?
 Tom (9:05 AM): Not yet. I just checked the tracking, and it's still at customs.
-Amy (9:06 AM): That's the third delay this month. Can you contact them directly?
+Amy (9:06 AM): That's the third delay this month. Can you contact the supplier directly?
 Tom (9:10 AM): I'll call them right now and update you by lunchtime.`,
     ],
     qs: [
@@ -755,7 +755,7 @@ Tom (9:10 AM): I'll call them right now and update you by lunchtime.`,
 Bright Path Media is seeking a Marketing Coordinator to join our growing team. Responsibilities include managing social media accounts, coordinating promotional events, and analyzing campaign performance. Candidates should have at least two years of marketing experience and strong writing skills. This is a full-time position based in our downtown office, with the option to work remotely two days per week. Interested applicants should submit a résumé and cover letter to careers@brightpathmedia.com by June 15.`,
     ],
     qs: [
-      { question: 'What is the main responsibility listed for this position?', choices: ['Managing the budget', 'Managing social media accounts', 'Hiring new staff', 'Leading sales calls'], answerIndex: 1 },
+      { question: 'What is one responsibility listed for this position?', choices: ['Managing the budget', 'Managing social media accounts', 'Hiring new staff', 'Leading sales calls'], answerIndex: 1 },
       { question: 'What qualification is required?', choices: ['A graduate degree', 'At least two years of marketing experience', 'Fluency in three languages', 'Five years of management experience'], answerIndex: 1 },
       { question: 'How can candidates apply?', choices: ['By calling the office', 'By emailing a résumé and cover letter', 'By visiting in person', 'By mailing a printed application'], answerIndex: 1 },
     ],
@@ -767,7 +767,7 @@ The east parking lot will be closed for resurfacing from July 8 to July 10. Duri
     ],
     qs: [
       { question: 'Why is the parking lot closing?', choices: ['For a company event', 'For resurfacing', 'Due to flooding', 'For a security inspection'], answerIndex: 1 },
-      { question: 'What are employees advised to do?', choices: ['Work from home', 'Use the visitor lot or public transportation', 'Carpool with a supervisor', 'Park on a different street'], answerIndex: 1 },
+      { question: 'What are employees advised to do?', choices: ['Work from home', 'Use the visitor lot or public transportation', 'Carpool with a supervisor', 'Park at a nearby shopping mall'], answerIndex: 1 },
     ],
   },
   {
@@ -822,7 +822,7 @@ Starting next month, our company will adopt a business casual dress code Monday 
 Join productivity expert Daniel Wu for a free 60-minute webinar on practical time-management strategies for busy professionals. The session takes place on August 20 at 1:00 p.m. and will include a live Q&A at the end. Registration is required, and seats are limited to the first 200 participants. Sign up today at www.timemasterseries.com.`,
     ],
     qs: [
-      { question: 'Who is hosting the webinar?', choices: ['Daniel Wu', 'A software company', 'A university', 'A government agency'], answerIndex: 0 },
+      { question: 'Who will lead the webinar?', choices: ['Daniel Wu', 'A software company', 'A university', 'A government agency'], answerIndex: 0 },
       { question: 'How long will the webinar last?', choices: ['30 minutes', '60 minutes', '90 minutes', '2 hours'], answerIndex: 1 },
       { question: 'What is required to attend?', choices: ['Payment', 'Registration', 'A referral', 'Prior experience'], answerIndex: 1 },
     ],
