@@ -71,3 +71,19 @@ log. People can edit the backlog and rotation; the session appends to the log.
 ## Log
 
 <!-- newest first: ### YYYY-MM-DD · Day N · Area -->
+
+### 2026-12-05 · Day 5 · Mock sets 2 and 3
+
+- Checked (third pass, focused on unclear pronouns, question wording vs passage, distractors that describe the key, internal contradictions, unnatural English): `src/data/fullMockExamSet2.ts` and `src/data/fullMockExamSet3.ts`. Items in the open 2026-10-24 and 2026-11-21 PRs were not repeated.
+- Fix `S2-L4-10-q3`: distractor "At the front desk" also describes the keyed "In the lobby" (a library's front desk is in the lobby); → "At a nearby bookstore".
+- Fix `S2-L4-7-q2`: "What must visitors wear?" — the talk says "everyone must wear…" and never mentions visitors; → "What must everyone entering the site wear?".
+- Fix `S2-R7-D1-q1`: the key was the only choice not phrased "To …", giving it away; → "To report a missing confirmation email".
+- Fix `S3-R7-D1`: "Since … since …" in one sentence; second → "because".
+- Fix `S3-R7-T1`: the complaint says the desk came "black instead of the white one I ordered" but no passage named a colour; confirmation now reads "WorkSmart Adjustable Desk (White)".
+- Fix `S3-L4-3-q2`: "What feature is mentioned?" while the key names two; → "What features are mentioned?".
+- Fix `S3-R7-T3`: "includes access to both days, including…"; → "covers both days, including…".
+- Fix `S3-R7-T1-q4`: choice "until it's resolved" had no clear referent; → "until the issue is resolved".
+- Fix `S3-R7-S5-q1`: distractor "The price" is arguable ("a decent chair for the price"); → choices The color / The lumbar support / The armrests / The delivery speed (key unchanged).
+- Fix `S3-R7-S2-q1`: "a main duty" though the ad does not rank duties; → "one of the duties".
+- Improvement `S2-R7-S5`: "completely solved my back pain" → "completely relieved my back pain".
+- Needs human review: sign-offs with title + surname only (`S2-R7-T1` Ms. Delgado, `S3-R7-D1` Mr. Alvarez, `S3-R7-T1` Ms. Field); `S2-L2-10` "We received it last week." may read as an answer; `S2-R5-23` "pay __ cash or credit card"; `S2-R7-S8-q3` registration vs session; `S2-R6-1` "the building will implement"; `S2-L4-5` "Sunday as a backup" when Sunday has storms; weekdays in `S2-R7-S9` (2024) and `S2-R7-T2` (2023) imply different years; comma splices in `S2-L3-1`, `S2-L3-12` scripts; `S3-L3-2` q1 "an office space" and q3 "ask about"; `S3-L4-7-q1` briefing location; `S3-R6-4` letter has no closing; `S3-R6-3` "An annual fire drill"; `S3-L4-5` "3rd and 5th Avenue". Left as is.

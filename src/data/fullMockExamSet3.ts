@@ -385,7 +385,7 @@ const part4Data: TalkData[] = [
       "Good evening everyone, and thank you for joining us tonight. We're thrilled to unveil our newest smartphone model, featuring a longer battery life and an improved camera system. The device will be available in stores starting next Friday, and pre-orders open tonight on our website.",
     qs: [
       { question: 'What is being introduced?', choices: ['A new laptop', 'A new smartphone model', 'A new tablet', 'A new smartwatch'], answerIndex: 1 },
-      { question: 'What feature is mentioned?', choices: ['A foldable screen', 'Longer battery life and an improved camera', 'Waterproof design', 'Wireless charging'], answerIndex: 1 },
+      { question: 'What features are mentioned?', choices: ['A foldable screen', 'Longer battery life and an improved camera', 'Waterproof design', 'Wireless charging'], answerIndex: 1 },
       { question: 'When do pre-orders open?', choices: ['Next Friday', 'Tonight', 'Next month', 'Tomorrow morning'], answerIndex: 1 },
     ],
   },
@@ -607,7 +607,7 @@ Driver (2:18 PM): No problem, I'll update the schedule and send a confirmation t
 Golden Gate Logistics is seeking an experienced Warehouse Supervisor to oversee daily operations at our regional distribution center. Duties include managing a team of 15 staff, coordinating inbound and outbound shipments, and maintaining inventory accuracy. Candidates should have at least three years of warehouse management experience and a valid forklift certification. This is a full-time position with weekend shifts required twice a month. Interested applicants should send a résumé to jobs@goldengatelogistics.com by July 20.`,
     ],
     qs: [
-      { question: 'What is a main duty of this position?', choices: ['Designing marketing materials', 'Coordinating inbound and outbound shipments', 'Hiring new drivers', 'Managing the company budget'], answerIndex: 1 },
+      { question: 'What is one of the duties of this position?', choices: ['Designing marketing materials', 'Coordinating inbound and outbound shipments', 'Hiring new drivers', 'Managing the company budget'], answerIndex: 1 },
       { question: 'What certification is required?', choices: ['A driving license', 'Forklift certification', 'A safety inspector license', 'A first-aid certificate'], answerIndex: 1 },
       { question: 'How often are weekend shifts required?', choices: ['Every weekend', 'Twice a month', 'Once a year', 'Never'], answerIndex: 1 },
     ],
@@ -641,7 +641,7 @@ Palm Grove Hotel Events Team`,
 I bought the ErgoFlex office chair three weeks ago. The lumbar support is excellent and has really helped my back pain during long work hours. However, assembly took much longer than expected because the instructions were unclear. The armrests also feel a bit wobbly. Overall, it's a decent chair for the price, but I'd suggest the company improve the assembly guide.`,
     ],
     qs: [
-      { question: 'What does the reviewer like about the chair?', choices: ['The price', 'The lumbar support', 'The armrests', 'The color'], answerIndex: 1 },
+      { question: 'What does the reviewer like about the chair?', choices: ['The color', 'The lumbar support', 'The armrests', 'The delivery speed'], answerIndex: 1 },
       { question: 'What problem did the reviewer have?', choices: ['The chair arrived damaged', 'Assembly instructions were unclear', 'The chair was too expensive', 'It was delivered late'], answerIndex: 1 },
       { question: 'What does the reviewer suggest?', choices: ['Lowering the price', 'Improving the assembly guide', 'Offering more colors', 'Adding a warranty'], answerIndex: 1 },
     ],
@@ -716,7 +716,7 @@ const part7Double: PassageData[] = [
 Thank you for your purchase, Mr. Alvarez! You ordered 1 ClearView Pro Projector for 8,900 baht, including a 2-year manufacturer's warranty. Your order will be shipped within 2-3 business days.`,
       `Subject: Projector Not Turning On
 Dear Customer Service,
-I received my ClearView Pro Projector (order #91027) five days ago, but it will not turn on at all, even after trying different power outlets. Since this is covered under the 2-year warranty, I would like to request a replacement unit rather than a repair, since I need it for a client presentation next week.
+I received my ClearView Pro Projector (order #91027) five days ago, but it will not turn on at all, even after trying different power outlets. Since this is covered under the 2-year warranty, I would like to request a replacement unit rather than a repair, because I need it for a client presentation next week.
 Regards,
 Mr. Alvarez`,
     ],
@@ -754,7 +754,7 @@ const part7Triple: PassageData[] = [
       `Introducing the WorkSmart Adjustable Desk
 Sit or stand with ease. This height-adjustable desk features a spacious 120cm surface and smooth electric controls. Now available for 6,500 baht (regularly 8,000 baht) for a limited time. Free assembly included with every purchase.`,
       `Order Confirmation #33204
-Thank you for your order, Ms. Field! You purchased 1 WorkSmart Adjustable Desk for 6,500 baht, with free assembly scheduled for delivery day. Your order will arrive within 5-7 business days.`,
+Thank you for your order, Ms. Field! You purchased 1 WorkSmart Adjustable Desk (White) for 6,500 baht, with free assembly scheduled for delivery day. Your order will arrive within 5-7 business days.`,
       `Subject: Wrong Desk Color Delivered
 Dear Customer Service,
 I received order #33204 today, but the desk delivered is black instead of the white one I ordered. The assembly technician said he could not proceed until this is resolved. Could you please arrange for the correct desk to be sent as soon as possible?
@@ -765,7 +765,7 @@ Ms. Field`,
       { question: 'What is the regular price of the desk?', choices: ['6,000 baht', '6,500 baht', '7,500 baht', '8,000 baht'], answerIndex: 3 },
       { question: 'What is included with every purchase?', choices: ['A free chair', 'Free assembly', 'Free delivery insurance', 'A lifetime warranty'], answerIndex: 1 },
       { question: 'What problem does Ms. Field report?', choices: ['The desk arrived damaged', 'Wrong color delivered', 'The desk was too small', 'It never arrived'], answerIndex: 1 },
-      { question: 'What does the assembly technician say?', choices: ['He will fix the color himself', 'He cannot proceed until it\'s resolved', 'He needs more tools', 'He will return tomorrow'], answerIndex: 1 },
+      { question: 'What does the assembly technician say?', choices: ['He will fix the color himself', 'He cannot proceed until the issue is resolved', 'He needs more tools', 'He will return tomorrow'], answerIndex: 1 },
       { question: 'What is the order number?', choices: ['32304', '33204', '34203', '33402'], answerIndex: 1 },
     ],
   },
@@ -802,7 +802,7 @@ Day 2: Industry panel discussions and networking dinner
 Early registration deadline: August 30 (discounted rate: 2,800 baht)`,
       `Subject: Expo Registration Confirmed
 Dear Mr. Anurak,
-Thank you for registering for the Regional Manufacturing Expo at the early-bird rate of 2,800 baht. Your registration includes access to both days, including the networking dinner on Day 2. Your badge will be available for pickup at the registration desk.
+Thank you for registering for the Regional Manufacturing Expo at the early-bird rate of 2,800 baht. Your registration covers both days, including the networking dinner on Day 2. Your badge will be available for pickup at the registration desk.
 Best regards,
 Expo Registration Team`,
       `Subject: Reminder: Expo Begins in 5 Days
