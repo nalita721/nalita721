@@ -421,7 +421,7 @@ const part4Data: TalkData[] = [
       'Before entering the construction site, everyone must wear a hard hat, safety goggles, and steel-toed boots. Stay behind the yellow barriers at all times, and do not operate any equipment unless you\'ve been certified. If you notice any hazard, report it immediately to the site supervisor.',
     qs: [
       { question: 'Where is this briefing taking place?', choices: ['In an office', 'At a construction site', 'In a warehouse', 'At a hospital'], answerIndex: 1 },
-      { question: 'What must visitors wear?', choices: ['Name tags only', 'Hard hats, goggles, and steel-toed boots', 'Uniforms', 'Gloves only'], answerIndex: 1 },
+      { question: 'What must everyone entering the site wear?', choices: ['Name tags only', 'Hard hats, goggles, and steel-toed boots', 'Uniforms', 'Gloves only'], answerIndex: 1 },
       { question: 'What should be reported to the supervisor?', choices: ['Lunch breaks', 'Any hazard', 'Late arrivals', 'Equipment requests'], answerIndex: 1 },
     ],
   },
@@ -449,7 +449,7 @@ const part4Data: TalkData[] = [
     qs: [
       { question: 'What event is taking place?', choices: ['A book club meeting', 'An author talk', 'A poetry competition', 'A film screening'], answerIndex: 1 },
       { question: 'What will happen after the discussion?', choices: ['A raffle drawing', 'A question and answer session', 'A dinner reception', 'A film screening'], answerIndex: 1 },
-      { question: 'Where can attendees buy the book?', choices: ['Online only', 'In the lobby', 'At the front desk', 'Not available that night'], answerIndex: 1 },
+      { question: 'Where can attendees buy the book?', choices: ['Online only', 'In the lobby', 'At a nearby bookstore', 'Not available that night'], answerIndex: 1 },
     ],
   },
 ]
@@ -640,7 +640,7 @@ Driftwood Car Rentals`,
   {
     texts: [
       `★★★★★ Review by R. Alston
-I bought the ErgoFlex office chair three months ago, and it has completely solved my back pain during long work days. The lumbar support is excellent, and assembly took less than twenty minutes. The only downside is that the armrests are not adjustable. Still, I'd highly recommend it to anyone who sits at a desk all day.`,
+I bought the ErgoFlex office chair three months ago, and it has completely relieved my back pain during long work days. The lumbar support is excellent, and assembly took less than twenty minutes. The only downside is that the armrests are not adjustable. Still, I'd highly recommend it to anyone who sits at a desk all day.`,
     ],
     qs: [
       { question: 'What does the reviewer like about the product?', choices: ['The price', 'The lumbar support and easy assembly', 'The armrests', 'The color options'], answerIndex: 1 },
@@ -724,7 +724,7 @@ Best regards,
 Summit Support Team`,
     ],
     qs: [
-      { question: 'Why is Victor writing?', choices: ['To cancel his registration', 'He did not receive his confirmation email', 'To request a refund', 'To change his session'], answerIndex: 1 },
+      { question: 'Why is Victor writing?', choices: ['To cancel his registration', 'To report a missing confirmation email', 'To request a refund', 'To change his session'], answerIndex: 1 },
       { question: 'What is Victor\'s registration ID?', choices: ['LS-2207', 'LS-2270', 'LS-7220', 'LS-2027'], answerIndex: 0 },
       { question: 'What caused the problem?', choices: ['A system outage', 'His inbox was full', 'A late payment', 'A cancelled event'], answerIndex: 1 },
       { question: 'What did the support team do?', choices: ['Issued a refund', 'Resent the email to an alternate address', 'Cancelled his registration', 'Upgraded his ticket'], answerIndex: 1 },
