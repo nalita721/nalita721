@@ -311,7 +311,7 @@ const part3Data: ConvoData[] = [
       'Man: Most of it can, but the section above the loading dock needs to be reinforced first. That will add about two weeks to the project.\n' +
       "Woman: That's fine, as long as the system is running before the hot season. Please ask SunPeak for an updated timeline.",
     qs: [
-      { question: 'Who inspected the roof?', choices: ['A building owner', 'A city official', 'A factory worker', 'An engineer from an energy company'], answerIndex: 3 },
+      { question: 'Who inspected the roof?', choices: ['An inspector from the city', 'A worker at the factory', 'A roofing contractor', 'An engineer from an energy company'], answerIndex: 3 },
       { question: 'What does the man say about the area above the loading dock?', choices: ['It must be reinforced', 'It is too shaded', 'It will be used for storage', 'It has already been repaired'], answerIndex: 0 },
       { question: 'What does the woman ask the man to request?', choices: ['A price reduction', 'A revised schedule', 'A second inspection', 'A product catalog'], answerIndex: 1 },
     ],
@@ -394,7 +394,7 @@ const part4Data: TalkData[] = [
       'In business news, regional carrier Skylark Air announced yesterday that it will launch direct flights from Chiang Mai to Hanoi and Kuala Lumpur starting in March. The airline says the new routes respond to growing demand from both tourists and business travelers. To celebrate, Skylark is offering introductory one-way fares from just 1,990 baht for tickets booked before the end of January.',
     qs: [
       { question: 'What is the news report mainly about?', choices: ['An airline merger', 'New flight routes', 'An airport expansion', 'A pilot shortage'], answerIndex: 1 },
-      { question: 'According to the speaker, why is the airline making the change?', choices: ['To reduce fuel costs', 'To replace older aircraft', 'To respond to increased demand', 'To compete with train services'], answerIndex: 2 },
+      { question: 'According to the speaker, why is the airline adding the new routes?', choices: ['To reduce fuel costs', 'To replace older aircraft', 'To respond to increased demand', 'To compete with train services'], answerIndex: 2 },
       { question: 'What is offered for tickets booked before the end of January?', choices: ['Lower introductory fares', 'Free checked baggage', 'Double reward points', 'Free seat upgrades'], answerIndex: 0 },
     ],
   },
@@ -530,7 +530,7 @@ interface TextCompletionData {
 const part6Data: TextCompletionData[] = [
   {
     text: `To: All Staff
-From: Facilities Management
+From: IT Department
 Subject: Network Upgrade This Weekend
 
 Please be aware that our office network will be upgraded this Saturday from 8:00 a.m. to 6:00 p.m. During this time, Internet and e-mail services will be __(1)__ unavailable. Staff who need to work on Saturday are encouraged to make other __(2)__. __(3)__ Once the upgrade is complete, connection speeds are expected to be nearly twice as fast as they are now. We appreciate your __(4)__ while this important work is carried out.`,
@@ -633,7 +633,7 @@ Ploy Arunrat (8:55 A.M.): Please do. The slides are in the shared folder under "
 Kevin Marsh (8:56 A.M.): Got it. I'll begin with the market overview and leave the pricing section for you.`,
     ],
     qs: [
-      { question: 'Why will Ms. Arunrat be late?', choices: ['She missed her train', 'She had to visit a client first', 'She is stuck in traffic', 'Her train has been delayed by a power failure'], answerIndex: 3 },
+      { question: 'Why will Ms. Arunrat be late?', choices: ['She missed her train', 'She had to visit a client first', 'She is stuck in traffic', 'There is a problem with her train'], answerIndex: 3 },
       { question: 'What will Mr. Marsh most likely do first in the meeting?', choices: ['Present pricing information', 'Introduce Ms. Arunrat', 'Give a market overview', 'Show a product sample'], answerIndex: 2 },
     ],
   },

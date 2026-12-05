@@ -71,3 +71,13 @@ log. People can edit the backlog and rotation; the session appends to the log.
 ## Log
 
 <!-- newest first: ### YYYY-MM-DD · Day N · Area -->
+
+### 2026-12-06 · Day 6 · Mock set 4 + HSK 4 vocabulary
+
+- Checked (second pass, focused on keys that give themselves away, question wording vs talk/passage, passage plausibility, unnatural English): `src/data/fullMockExamSet4.ts`, Parts 1–7. Items in the open 2026-10-25 and 2026-11-22 PRs were not repeated.
+- Fix `S4-R7-S1-q1`: the key was the only long, specific choice and copied "power failure" from the text; → "There is a problem with her train" (key unchanged).
+- Fix `S4-L3-11-q1`: the key was twice as long as the others and repeated the talk's wording; distractors rewritten to the same length (key unchanged).
+- Fix `S4-R6-1`: a network/Internet/e-mail upgrade notice came "From: Facilities Management"; → "From: IT Department".
+- Fix `S4-L4-4-q2`: asked why the airline is "making the change" while the talk describes new routes; → "adding the new routes".
+- Backlog (Sunday): HSK 4 vocabulary part 2 completed — new file `src/data/langs/zh-hsk4-vocab-f.ts` with words h4-501 … h4-600 in chapters 21–24 (study and rules; feelings and relationships; daily life, time and actions; connectives, adverbs and quantity words). Checked against HSK 1–3 and h4-1 … h4-500 (open PRs) for repeats (none); pinyin cross-checked with pypinyin. Not shown in the app yet. Progress: 600 of 600 HSK 4 words once the six vocabulary PRs are merged; next backlog item is HSK 4 grammar + mock and enabling the level.
+- Needs human review: `S4-L3-8-q1` "What is the man's news?"; `S4-R7-D2-q5` key explains the attachment rather than the e-mail's purpose; `S4-R7-T1` q1 gives away q3; `S4-R7-T3` "all day then"; `S4-R5-25` repeats `S4-R5-2` (by the end of) and `S4-R5-28` repeats `S4-R5-7` (who); number/date choices out of order in `S4-L3-10-q2`, `S4-R7-S9-q2`, `S4-R7-T1-q2`; HSK 4 level of 以, 之, 由, 使, 当, 是否; a native-speaker spot-check of the 100 new examples and historical mnemonics (帅, 骗, 秒, 符, 断, 乱).
