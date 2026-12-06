@@ -71,3 +71,11 @@ log. People can edit the backlog and rotation; the session appends to the log.
 ## Log
 
 <!-- newest first: ### YYYY-MM-DD · Day N · Area -->
+
+### 2026-12-07 · Day 7 · Chinese pinyin foundations
+
+- Checked (third pass, focused on Thai sound approximations, aspiration pairs, absolute wording, stroke names): `src/data/langs/zh-foundations.ts`. Items in the open 2026-10-26 and 2026-11-23 PRs were not repeated.
+- Fix final "-i (zhi chi shi ri)" note: "คล้าย เชอ" teaches chī as chē (车), which the drill lists as a wrong answer for 吃; → "คล้าย ชือ/ชรือ", matching the item's own อือ.
+- Fix first tip: "in real speech syllables are always linked" (เสมอ); → "usually linked in pairs or phrases".
+- Improvement initial "h": "like German ch" is ambiguous (ich vs Bach); → "like ch in German Bach".
+- Needs human review: initial z labelled "จ/ตซ" (จ is already used for j and zh); final o "ปลายเสียงคล้าย อัว" (the glide is at the start); final ua "อัว-อา"; wo "หวอ/อัว" (ห makes a Thai rising tone). Left as is.
